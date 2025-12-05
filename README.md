@@ -1,7 +1,7 @@
 ## INSTALACIÓN
 ```
-git clone https://github.com/barba99/Traductor 
-cd Traductor 
+git clone https://github.com/Devi12a/Ddominio3 
+cd Ddominio3 
 python traductor.py
 ```
 
